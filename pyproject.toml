@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fridaybot-fro"
+version = "0.0.1"
+requires-python = ">=3.12"
+
+[project.scripts]
+fro = "fro:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["fro"]

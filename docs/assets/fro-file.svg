@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="32" viewBox="0 0 56 62" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+  <style>
+    svg { color: #24292f; }
+    @media (prefers-color-scheme: dark) { svg { color: #f0f6fc; } }
+  </style>
+  <path d="M10 3h25l13 13v43H10Z" />
+  <path d="M35 3v13h13" />
+  <g transform="translate(16 24) scale(0.26)" stroke-width="5">
+    <path d="M10 10h80L50 90z" />
+    <path d="M28 15h54L55 70z" />
+  </g>
+</svg>
