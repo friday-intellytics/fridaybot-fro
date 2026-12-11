@@ -36,4 +36,13 @@ See the [workslop study by BetterUp Labs and Stanford Social Media Lab](https://
 
 - [ ] Publish the `.fro` format specification so other tools can read and write Fro files.
 - [ ] Let readers rerun a saved step and check its result.
-- [ ] Add an MCP server so AI assistants can create Fro files.
+
+## Install
+
+*Releasing soon!*
+
+Requires Python 3.12 or later.
+
+```sh
+pip install fridaybot-fro
+```
